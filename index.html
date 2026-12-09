@@ -1,93 +1,164 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NeuroTabs · Bio-Tabular AI</title>
 <meta name="description" content="NeuroTabs builds Lumi, a bio-tabular foundation model. Synthetic data generation with cohort augmentation and digital twins.">
-<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="image/logo.png">
-<script>
-  (function(){
-    var t = null;
-    try{ t = localStorage.getItem('theme'); }catch(e){}
-    if(t !== 'light' && t !== 'dark') t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', t);
-  })();
-</script>
+<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Silkscreen&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7l8 6 8-6"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></symbol>
-    <symbol id="i-cohort" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 13.4c1.9.8 3 2.6 3 5.6"/></g></symbol>
-    <symbol id="i-twin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5"/><circle cx="17" cy="9" r="2.5" stroke-dasharray="2.5 2.5"/><path d="M14.5 19c.3-2.4 1.1-3.7 2.5-4.2 2.4.3 4 2 4.5 4.2" stroke-dasharray="2.5 2.5"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-cohort" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 13.4c1.9.8 3 2.6 3 5.6"/></g></symbol>
+    <symbol id="i-twin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><path d="M2.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5"/><circle cx="17" cy="9" r="2.5" stroke-dasharray="2.5 2.5"/><path d="M14.5 19c.3-2.4 1.1-3.7 2.5-4.2 2.4.3 4 2 4.5 4.2" stroke-dasharray="2.5 2.5"/></g></symbol>
   </defs>
 </svg>
 
-<header class="navbar">
+<header class="nav" id="nav">
   <div class="container">
-    <a class="brand" href="/"><img src="image/logo.png" alt="NeuroTabs logo" width="28" height="28"><span>Neuro<b>Tabs</b></span></a>
+    <a class="brand" href="/"><img src="image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
     <nav class="nav-right" aria-label="Main">
       <ul class="nav-links">
         <li><a href="#lumi">Lumi</a></li>
         <li><a href="/research">Research</a></li>
         <li><a href="/docs">Docs</a></li>
-        <li><a href="#contact">Contact</a></li>
       </ul>
       <a class="icon-btn" href="https://github.com/neurotabs" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg><use href="#i-github"/></svg></a>
-      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Switch light / dark mode" title="Switch light / dark mode"><svg class="sun"><use href="#i-sun"/></svg><svg class="moon"><use href="#i-moon"/></svg></button>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact">Contact us</a>
     </nav>
   </div>
 </header>
 
-<main class="container">
+<main>
 
   <section class="hero">
-    <div>
-      <div class="eyebrow">Bio-Tabular AI lab</div>
-      <h1>AI built for <b>health and biology</b>.</h1>
-      <p class="lead">We build Lumi, a foundation model for health and biology data: patient records, gene expression and wearables. It generates synthetic data, with special capabilities for cohort augmentation and digital twins.</p>
-      <div class="tags"><span>Health</span><span>Genomics</span><span>Tabular AI</span><span>Synthetic Data</span></div>
-    </div>
-    <img class="hero-logo" src="image/logo.png" alt="" width="120" height="120">
-  </section>
-
-  <section id="lumi" style="margin-top:56px">
-    <div class="card">
-      <div class="card-tag">Foundation model · Bio-tabular</div>
-      <h3>Lumi <span class="status up">In development</span></h3>
-      <p>Lumi generates realistic, privacy-safe synthetic data for health and biology, because shareable data is the biggest blocker in health and genomics research. It has two special capabilities built for this work.</p>
-      <div class="caps">
-        <div class="cap"><svg class="cap-ico"><use href="#i-cohort"/></svg><b>Cohort augmentation</b><span class="d">Grow small or imbalanced patient cohorts with realistic synthetic patients, so studies have enough data in every group.</span></div>
-        <div class="cap"><svg class="cap-ico"><use href="#i-twin"/></svg><b>Digital twin</b><span class="d">Create a synthetic counterpart of a patient or sample, and explore "what if" scenarios without touching the real record.</span></div>
-      </div>
-      <ul class="flakes"><li>EHR</li><li>RNA-seq</li><li>Wearables</li><li>Clinical trials</li></ul>
-      <a class="cta" href="https://github.com/neurotabs/lumi" target="_blank" rel="noopener">Follow Lumi on GitHub →</a>
-    </div>
-  </section>
-
-  <section id="research">
-    <h2 class="sec">Research</h2>
-    <p class="intro">Lumi builds on our work on synthetic tabular data. Read the papers, results and code behind it.</p>
-    <a class="cta" href="/research">See our research →</a>
-  </section>
-
-  <section id="contact">
-    <h2 class="sec">Get in touch</h2>
-    <div class="contact">
+    <div class="container">
       <div>
-        <p>Interested in early access to Lumi, a research collaboration or a partnership? We'd love to hear from you.</p>
-        <a class="email-btn" href="mailto:inyoman.m@chula.ac.th"><svg><use href="#i-mail"/></svg>Email us</a>
-        <a class="ghost-btn" href="https://github.com/neurotabs" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>GitHub</a>
+        <div class="eyebrow">Bio-tabular AI lab</div>
+        <h1>AI built for<br><span class="blue">health and biology.</span></h1>
+        <p class="lead">We build Lumi, a foundation model for health and biology data: patient records, gene expression and wearables. It generates synthetic data, with special capabilities for cohort augmentation and digital twins.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#lumi">Meet Lumi <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="/research">Read our research</a>
+        </div>
+        <div class="meta-row"><span>Health</span><span>Genomics</span><span>Tabular AI</span></div>
+      </div>
+
+      <div class="viz" aria-hidden="true">
+        <div class="viz-card">
+          <div class="viz-top"><i></i><i></i><i></i><span>real_cohort.csv</span></div>
+          <table>
+            <thead><tr><th>id</th><th>age</th><th>sex</th><th>gene_A</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>P-014</td><td>54</td><td>F</td><td>8.21</td><td></td></tr>
+              <tr><td>P-027</td><td>61</td><td>M</td><td>5.67</td><td></td></tr>
+              <tr><td>P-031</td><td>47</td><td>F</td><td>7.03</td><td></td></tr>
+            </tbody>
+          </table>
+          <div class="viz-mid"><svg><use href="#i-down"/></svg> Lumi generates</div>
+          <table>
+            <tbody>
+              <tr class="syn"><td>S-001</td><td>52</td><td>F</td><td>7.88</td><td><span class="tag">synthetic</span></td></tr>
+              <tr class="syn"><td>S-002</td><td>58</td><td>M</td><td>6.12</td><td><span class="tag">synthetic</span></td></tr>
+              <tr class="syn"><td>S-003</td><td>49</td><td>F</td><td>7.41</td><td><span class="tag">synthetic</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">Illustrative example. Not real patient data.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="lumi">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">The model</span>
+        <h2>Realistic data, <span class="blue">without the risk.</span></h2>
+        <p>Lumi generates realistic, privacy-safe synthetic data for health and biology, because shareable data is the biggest blocker in health and genomics research. It has two special capabilities built for this work.</p>
+      </div>
+
+      <div class="panel reveal">
+        <div class="cell">
+          <span class="num">01</span>
+          <div class="cell-ico"><svg><use href="#i-cohort"/></svg></div>
+          <h3>Cohort augmentation</h3>
+          <p>Grow small or imbalanced patient cohorts with realistic synthetic patients, so studies have enough data in every group.</p>
+          <ul class="ticks"><li>Balance rare groups</li><li>Add statistical power</li></ul>
+        </div>
+        <div class="cell">
+          <span class="num">02</span>
+          <div class="cell-ico"><svg><use href="#i-twin"/></svg></div>
+          <h3>Digital twin</h3>
+          <p>Create a synthetic counterpart of a patient or sample, and explore "what if" scenarios without touching the real record.</p>
+          <ul class="ticks"><li>Simulate scenarios</li><li>Keep real records private</li></ul>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal"><h3>Bring your table</h3><p>Clinical records, omics or sensor data in a familiar tabular format.</p></div>
+        <div class="step reveal"><h3>Lumi learns the structure</h3><p>The patterns and relationships between columns, not individual people.</p></div>
+        <div class="step reveal"><h3>Get synthetic data</h3><p>New rows that you can share, test on and augment your studies with.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Built for</span>
+        <h2>The data biology <span class="blue">actually runs on.</span></h2>
+      </div>
+      <div class="types reveal">
+        <div class="type"><b>EHR</b><span>Electronic health records</span></div>
+        <div class="type"><b>RNA-seq</b><span>Gene expression</span></div>
+        <div class="type"><b>Wearables</b><span>Sensor and activity data</span></div>
+        <div class="type"><b>Trials</b><span>Clinical trial tables</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="teasers">
+        <a class="teaser reveal" href="/research">
+          <span class="badge">Research</span>
+          <h3>Synthetic data for RNA-seq</h3>
+          <p>The ongoing research behind Lumi: ensemble synthetic data generation for gene expression, with open code.</p>
+          <span class="go">See our research →</span>
+        </a>
+        <a class="teaser reveal" href="/docs">
+          <span class="badge plain">Coming soon</span>
+          <h3>Documentation</h3>
+          <p>Quickstart, guides and an API reference for Lumi are on the way. See what to expect.</p>
+          <span class="go">Preview the docs →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-wrap" id="contact">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="label">Get in touch</span>
+        <h2>Want early access to Lumi?</h2>
+        <p>Interested in a research collaboration or a partnership? We would love to hear from you.</p>
+        <div class="actions">
+          <a class="btn btn-white" href="mailto:inyoman.m@chula.ac.th"><svg><use href="#i-mail"/></svg> Email us</a>
+          <a class="btn btn-line" href="https://github.com/neurotabs/lumi" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Lumi on GitHub</a>
+        </div>
       </div>
     </div>
   </section>
@@ -95,13 +166,18 @@
 </main>
 
 <footer>
-  <div class="container">
-    <span>© <span id="year"></span> NeuroTabs · AI for health and biology</span>
-    <span><a href="/research">Research</a> · <a href="/docs">Docs</a> · <a href="https://github.com/neurotabs" target="_blank" rel="noopener">GitHub</a> · <a href="https://mahayasa.github.io/" target="_blank" rel="noopener">Founder</a></span>
+  <div class="container foot">
+    <div>
+      <a class="brand" href="/"><img src="image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
+      <div style="margin-top:8px">© <span id="year"></span> NeuroTabs · AI for health and biology</div>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/research">Research</a><a href="/docs">Docs</a><a href="https://github.com/neurotabs" target="_blank" rel="noopener">GitHub</a><a href="https://mahayasa.github.io/" target="_blank" rel="noopener">Founder</a>
+    </nav>
   </div>
 </footer>
 
-<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
 
 <script src="site.js"></script>
 </body>
