@@ -28,7 +28,16 @@
     <a class="brand" href="/"><img src="image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
     <nav class="nav-right" aria-label="Main">
       <ul class="nav-links">
-        <li><a href="/#lumi">Lumi</a></li>
+        <li class="has-menu" id="productsMenu">
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="productsPanel">Products <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="menu" id="productsPanel">
+            <div class="menu-card">
+              <div class="menu-item soon" aria-disabled="true"><b>neurotabs-studio <em>Coming soon</em></b></div>
+              <a class="menu-item" href="/#lumi"><b>Lumi</b><span>Tabular foundation model</span></a>
+              <a class="menu-item" href="https://github.com/neurotabs/synapse" target="_blank" rel="noopener"><b>synapse</b><span>Synthetic data agent</span></a>
+            </div>
+          </div>
+        </li>
         <li><a href="/research" class="active" aria-current="page">Research</a></li>
         <li><a href="/docs">Docs</a></li>
       </ul>

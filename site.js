@@ -16,6 +16,17 @@
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   });
 
+  /* Products dropdown */
+  var pm = document.getElementById('productsMenu');
+  if(pm){
+    var pb = pm.querySelector('.menu-btn');
+    function setMenu(open){ pm.classList.toggle('open', open); pb.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    pb.addEventListener('click', function(e){ e.stopPropagation(); setMenu(!pm.classList.contains('open')); });
+    document.addEventListener('click', function(e){ if(!pm.contains(e.target)) setMenu(false); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ setMenu(false); pb.focus(); } });
+    pm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+  }
+
   /* Gentle reveal on scroll */
   var items = document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window) || reduce){
