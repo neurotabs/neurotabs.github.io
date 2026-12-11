@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NeuroTabs Studio · Beta · NeuroTabs</title>
+<meta name="description" content="NeuroTabs Studio is a private, local-first AI data analyst for health and biomedical tables. Download the beta for Windows.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="image/logo.png">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5l7.6-1v7H3zM11.6 4.35L21 3v8.5h-9.4zM3 12.5h7.6v7L3 18.5zM11.6 12.5H21V21l-9.4-1.35z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></g></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></g></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></g></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M8 15l3-4 3 2 5-6"/></g></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a class="brand" href="/"><img src="image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
+    <nav class="nav-right" aria-label="Main">
+      <ul class="nav-links">
+        <li class="has-menu" id="productsMenu">
+          <button class="menu-btn active" type="button" aria-expanded="false" aria-controls="productsPanel">Products <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="menu" id="productsPanel">
+            <div class="menu-card">
+              <a class="menu-item" href="/studio"><b>neurotabs-studio <em>Beta</em></b><span>Local-first AI data analyst</span></a>
+              <a class="menu-item" href="/#lumi"><b>Lumi</b><span>Tabular foundation model</span></a>
+              <a class="menu-item" href="https://github.com/neurotabs/synapse" target="_blank" rel="noopener"><b>synapse</b><span>Synthetic data agent</span></a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/research">Research</a></li>
+        <li><a href="/docs">Docs</a></li>
+      </ul>
+      <a class="icon-btn" href="https://github.com/neurotabs" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg><use href="#i-github"/></svg></a>
+      <a class="btn btn-primary btn-sm nav-cta" href="/#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="page-hero studio-hero">
+    <div class="container">
+      <div class="eyebrow">Product</div>
+      <h1>NeuroTabs <span class="blue">Studio</span> <span class="beta-tag">Beta</span></h1>
+      <p class="lead">A private, local-first AI data analyst. Ask questions about any table in plain language. The code runs on your computer, and your rows never go to the AI. Specialised in health and biomedical data.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#download"><svg><use href="#i-download"/></svg> Download for Windows</a>
+        <a class="btn btn-ghost" href="https://github.com/neurotabs/neurotabs-studio" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> View on GitHub</a>
+      </div>
+      <div class="meta-row"><span>Beta v0.1.0</span><span>Windows</span><span>MIT license</span><span>Research prototype</span></div>
+      <div class="shot reveal">
+        <div class="shot-bar"><i></i><i></i><i></i><span>NeuroTabs Studio</span></div>
+        <img src="image/studio/home.png" alt="NeuroTabs Studio start screen with the prompt 'What do you want to learn from your data?'" width="1400" height="961">
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section class="section" id="download">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Download</span>
+        <h2>Get the <span class="blue">beta.</span></h2>
+        <p>Studio is in beta. It is a research prototype, so expect rough edges, and please do not use it for clinical decisions.</p>
+      </div>
+      <div class="dl-grid">
+        <div class="dl-card primary reveal">
+          <div class="dl-head"><svg class="dl-ico"><use href="#i-win"/></svg><div><h3>Windows installer</h3><span>Beta v0.1.0 · 64-bit</span></div></div>
+          <p>Download <code>NeuroTabs-Studio-Setup-&lt;version&gt;.exe</code> from the GitHub Releases page and run it.</p>
+          <a class="btn btn-primary" href="https://github.com/neurotabs/neurotabs-studio/releases" target="_blank" rel="noopener"><svg><use href="#i-download"/></svg> Download from Releases</a>
+          <p class="fine"><b>Heads up:</b> the installer is not code-signed yet, so Windows SmartScreen may say "Windows protected your PC". Choose <b>More info → Run anyway</b>.</p>
+        </div>
+        <div class="dl-card reveal">
+          <div class="dl-head"><svg class="dl-ico"><use href="#i-github"/></svg><div><h3>Run from source</h3><span>For developers · needs Node.js 20+</span></div></div>
+          <pre class="code"><code>git clone https://github.com/neurotabs/neurotabs-studio.git
+cd neurotabs-studio
+npm install
+npm start</code></pre>
+          <p class="fine">macOS and Linux installers are not available yet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before you install -->
+  <section class="section" id="requirements">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Before you install</span>
+        <h2>What you <span class="blue">need first.</span></h2>
+        <p>Check these four things and the first launch will be smooth.</p>
+      </div>
+      <div class="req-grid">
+        <div class="req reveal"><span class="req-n">1</span><h3>Windows computer</h3><p>The beta installer is for 64-bit Windows. Other systems are not supported yet.</p><span class="pill must">Required</span></div>
+        <div class="req reveal"><span class="req-n">2</span><h3>Python 3.9 or newer</h3><p>Analyses run in Python on your computer. Get it from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a>. On first launch, Studio checks it and offers to install the analysis packages for you.</p><span class="pill must">Required</span></div>
+        <div class="req reveal"><span class="req-n">3</span><h3>An AI model</h3><p>Run a local model, for example with <a href="https://ollama.com/" target="_blank" rel="noopener">Ollama</a>, or add a cloud API key in <b>Settings → AI models</b>. Any OpenAI-compatible service works, and so does the Claude Code CLI.</p><span class="pill must">Required</span></div>
+        <div class="req reveal"><span class="req-n">4</span><h3>A table to analyse</h3><p>CSV, TSV, Excel or Parquet. Make sure you have the right to use the data: ethics approval, data-use agreement or consent.</p><span class="pill must">Required</span></div>
+      </div>
+      <div class="note reveal">
+        <svg><use href="#i-shield"/></svg>
+        <p><b>Good to know.</b> Studio installs the analysis packages (pandas, NumPy, Matplotlib, SciPy, scikit-learn, and optionally openpyxl and PyArrow) only after you click <b>Proceed to install</b>. Connectors for extra models are off until you accept their terms.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What it can do -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">What Studio can do</span>
+        <h2>Ask. See the code. <span class="blue">Trust the result.</span></h2>
+        <p>The AI plans the analysis and writes Python. Your computer runs it, and every answer comes with the code that produced it.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-chat"/></svg></div><h3>Chat-first analysis</h3><p>Answers stream in. Each step appears as a card with its tables and charts, and the full code is one click away. Edit and re-run any cell in the notebook drawer, and export to <code>.ipynb</code>.</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-heart"/></svg></div><h3>Clinical helpers</h3><p>Built-in Table 1, missing-data report, clinical plausibility checks, and prediction models with AUROC, 95% CIs and calibration. Counts under 5 are shown as "&lt;5".</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-cpu"/></svg></div><h3>Any AI model</h3><p>Local (Ollama, LM Studio, llama-server, Jan) or cloud (OpenAI, Anthropic, Gemini, Groq, OpenRouter and more). Studio detects what is installed.</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-plug"/></svg></div><h3>Connectors</h3><p>Specialist models the analyst can call, all running locally: TabPFN, MedGemma, scGPT and Synapse for synthetic tables with a quality and privacy scorecard.</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-chart"/></svg></div><h3>Charts you can use</h3><p>Zoom, pan, copy, and export any chart as PNG.</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-book"/></svg></div><h3>History and appearance</h3><p>Analyses are saved on your computer, with search, rename and pin. Light and dark appearance.</p></div>
+      </div>
+
+      <div class="shots reveal">
+        <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>An analysis with a chart</span></div><img src="image/studio/analysis.png" alt="NeuroTabs Studio showing an analysis with a chart" width="1400" height="901" loading="lazy"></figure>
+        <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>Connectors</span></div><img src="image/studio/connectors.png" alt="NeuroTabs Studio connectors directory" width="1400" height="811" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="section" id="privacy">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Privacy</span>
+        <h2>Your rows <span class="blue">stay with you.</span></h2>
+        <p>The AI sees column names, summary statistics and filtered results. It never sees your raw rows.</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="plain">
+          <thead><tr><th>What the AI can see</th><th>Local model</th><th>Cloud model</th></tr></thead>
+          <tbody>
+            <tr><td>Column names, types, missing values</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>Summary statistics (counts under 5 shown as "&lt;5")</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>Tables from built-in helpers, such as Table 1</td><td>Yes</td><td>Aggregates only</td></tr>
+            <tr><td>Other tables and printed output</td><td>First rows, on this computer</td><td>Shape only</td></tr>
+            <tr><td>Raw rows, identifier values, figures, files</td><td>No</td><td>No</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="ticks priv-list reveal">
+        <li><b>Strict mode</b> uses local models only. Cloud models are never contacted.</li>
+        <li>Every request to an AI model is saved in a <b>local audit log</b>, and each answer has a receipt of what was sent.</li>
+        <li>API keys are encrypted with Windows credential protection. <b>No telemetry.</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Install steps -->
+  <section class="section" id="steps">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Install</span>
+        <h2>From download to <span class="blue">first answer.</span></h2>
+      </div>
+      <ol class="q-list reveal">
+        <li><b>Download and run the installer</b><span>Get the .exe from GitHub Releases. If SmartScreen appears, choose More info, then Run anyway.</span></li>
+        <li><b>Let Studio check your computer</b><span>On launch it checks Python, the analysis packages, the AI model and your computer. Click Proceed to install if packages are missing.</span></li>
+        <li><b>Connect an AI model</b><span>Use a local model, or add a cloud API key in Settings → AI models.</span></li>
+        <li><b>Open a table and ask</b><span>Open a CSV, Excel or Parquet file, or try the demo cohort, then ask your question in plain language.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">FAQ</span>
+        <h2>Questions, <span class="blue">answered.</span></h2>
+      </div>
+      <div class="faq reveal">
+        <div class="tabs" role="tablist" aria-label="FAQ topics">
+          <button class="tab active" role="tab" id="tab-start" aria-selected="true" aria-controls="panel-start" data-tab="start">Getting started</button>
+          <button class="tab" role="tab" id="tab-privacy" aria-selected="false" aria-controls="panel-privacy" data-tab="privacy" tabindex="-1">Privacy</button>
+          <button class="tab" role="tab" id="tab-using" aria-selected="false" aria-controls="panel-using" data-tab="using" tabindex="-1">Using Studio</button>
+        </div>
+
+        <div class="tab-panel active" role="tabpanel" id="panel-start" aria-labelledby="tab-start">
+          <details open><summary>Which systems does it run on?</summary><p>Windows is the only supported system for now. The beta ships as a 64-bit Windows installer. Developers can also run it from source with Node.js 20+ and Python 3.9+.</p></details>
+          <details><summary>Do I need to install Python myself?</summary><p>Yes, Python 3.9 or newer. Studio checks it on first launch and offers to install the analysis packages (pandas, NumPy, Matplotlib, SciPy, scikit-learn). It installs them only after you click <b>Proceed to install</b>.</p></details>
+          <details><summary>Windows says "Windows protected your PC". Is that safe?</summary><p>The installer is not code-signed yet, so SmartScreen warns about unknown publishers. Choose <b>More info → Run anyway</b>. You can read all the code on GitHub, and a signed installer is on the roadmap.</p></details>
+          <details><summary>Which AI models can I use?</summary><p>Any OpenAI-compatible endpoint. That includes local options (Ollama, LM Studio, llama-server, Jan) and cloud services (OpenAI, Anthropic, Gemini, Groq, OpenRouter and others). The Claude Code CLI also works. Studio detects what is installed.</p></details>
+          <details><summary>Do I need an account?</summary><p>No. There is no sign-in. A local model needs nothing else, and a cloud model needs your own API key.</p></details>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-privacy" aria-labelledby="tab-privacy" hidden>
+          <details open><summary>Does my data leave my computer?</summary><p>Your rows are read in place and never uploaded. The AI sees column names, summary statistics and filtered results, and the code it writes runs on your computer.</p></details>
+          <details><summary>What is the difference between a local and a cloud model?</summary><p>With a local model, the AI may also see the first rows of some tables, on your computer. With a cloud model, it gets aggregates and shape only, and any output that could show rows is withheld. <b>Strict mode</b> allows local models only.</p></details>
+          <details><summary>Can I check what was sent to the AI?</summary><p>Yes. Every request is written, with its exact content, to a local audit log, and each answer has a receipt showing what was sent and what stayed on your computer.</p></details>
+          <details><summary>Where are my API keys stored?</summary><p>They are encrypted with the operating system's credential protection. Studio has no telemetry.</p></details>
+          <details><summary>Is it safe for patient data?</summary><p>The privacy rules are safeguards, not guarantees: aggregates from small cohorts can still reveal information. You are responsible for having the right to use your data and for following laws such as PDPA, GDPR or HIPAA. Do not use Studio for clinical decisions.</p></details>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-using" aria-labelledby="tab-using" hidden>
+          <details open><summary>What kinds of files can I open?</summary><p>CSV, TSV, Excel and Parquet files. They are read in place.</p></details>
+          <details><summary>Can I see and reuse the code?</summary><p>Yes. Every answer comes with the code that produced it. Edit and re-run cells in the notebook drawer, and export to <code>.ipynb</code> (code only).</p></details>
+          <details><summary>What are connectors?</summary><p>Specialist models the analyst can call, all running locally: TabPFN for prediction, MedGemma for turning clinical notes into columns, scGPT for single-cell embeddings, and Synapse for synthetic tables. Each one is off until you accept its terms, and each keeps its own license, so check them before commercial use.</p></details>
+          <details><summary>Does Studio include Lumi?</summary><p>Not yet. Lumi, our tabular foundation model, is still in research. Cohort augmentation and patient simulation show as "coming soon" in the app. For synthetic tables today, use the Synapse connector.</p></details>
+          <details><summary>What does "beta" mean here?</summary><p>Studio is version 0.1.0, a research prototype. Features and screens will change, and results are for research only, not clinical decisions. Feedback is welcome on GitHub.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-wrap">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="label">Beta</span>
+        <h2>Try Studio on your data.</h2>
+        <p>Found a bug or have an idea? Tell us on GitHub or by email. Beta feedback shapes what we build next.</p>
+        <div class="actions">
+          <a class="btn btn-white" href="#download"><svg><use href="#i-download"/></svg> Download for Windows</a>
+          <a class="btn btn-line" href="https://github.com/neurotabs/neurotabs-studio/issues" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Report an issue</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container foot">
+    <div>
+      <a class="brand" href="/"><img src="image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
+      <div style="margin-top:8px">© <span id="year"></span> NeuroTabs · AI for health and biology</div>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a><a href="/research">Research</a><a href="/docs">Docs</a><a href="https://github.com/neurotabs" target="_blank" rel="noopener">GitHub</a><a href="https://mahayasa.github.io/" target="_blank" rel="noopener">Founder</a>
+    </nav>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+
+<script src="site.js"></script>
+</body>
+</html>

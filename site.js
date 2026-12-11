@@ -27,6 +27,31 @@
     pm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
   }
 
+  /* FAQ tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function showTab(t, focus){
+    tabs.forEach(function(b){
+      var on = b === t;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      var p = document.getElementById(b.getAttribute('aria-controls'));
+      if(p){ p.hidden = !on; p.classList.toggle('active', on); }
+    });
+    if(focus) t.focus();
+  }
+  tabs.forEach(function(b, i){
+    b.addEventListener('click', function(){ showTab(b); });
+    b.addEventListener('keydown', function(e){
+      var n = null;
+      if(e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+      if(e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+      if(e.key === 'Home') n = tabs[0];
+      if(e.key === 'End') n = tabs[tabs.length - 1];
+      if(n){ e.preventDefault(); showTab(n, true); }
+    });
+  });
+
   /* Gentle reveal on scroll */
   var items = document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window) || reduce){
