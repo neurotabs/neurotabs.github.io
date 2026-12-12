@@ -243,6 +243,8 @@ a.teaser:hover{ border-color: #BFD4FA; transform: translateY(-3px); box-shadow: 
 .shot-bar{ display: flex; align-items: center; gap: 8px; padding: 11px 16px; border-bottom: 1px solid var(--line); background: #fff; font-family: var(--mono); font-size: 12px; color: var(--muted); }
 .shot-bar i{ width: 9px; height: 9px; border-radius: 50%; background: var(--line); display: block; }
 .shot-bar span{ margin-left: 6px; }
+.shot-bar.slim{ padding: 8px 14px; gap: 6px; }
+.shot-bar.slim i{ width: 8px; height: 8px; }
 .shots{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 28px; }
 @media (max-width: 760px){ .shots{ grid-template-columns: 1fr; } }
 
