@@ -272,6 +272,9 @@ code{ font-family: var(--mono); font-size: .88em; background: var(--wash); borde
 .req p{ color: var(--muted); font-size: 15px; margin-bottom: 14px; }
 .pill{ display: inline-block; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
 .pill.must{ background: var(--blue-l); color: var(--blue-d); }
+.pill.rec{ background: var(--blue); color: #fff; margin-right: 4px; }
+.req .tip{ padding: 12px 14px; border-radius: 12px; background: var(--wash); border: 1px solid var(--line); font-size: 14.5px; }
+.req .tip b{ color: var(--ink); }
 @media (max-width: 760px){ .req-grid{ grid-template-columns: 1fr; } .req{ padding: 74px 22px 22px; } .req-n{ left: 22px; top: 22px; } }
 .note{ display: flex; gap: 14px; align-items: flex-start; margin-top: 18px; padding: 20px 22px; border-radius: 18px; background: var(--wash); border: 1px solid var(--line); }
 .note svg{ flex: none; width: 24px; height: 24px; color: var(--blue); margin-top: 2px; }
