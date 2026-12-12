@@ -318,6 +318,21 @@ summary:focus-visible{ outline-offset: -3px; }
 details p{ padding: 0 24px 22px; color: var(--muted); max-width: 46em; }
 details p b{ color: var(--ink); }
 
+/* ---------- Home: announcement + Studio spotlight ---------- */
+.announce{ display: inline-flex; align-items: center; gap: 10px; margin-bottom: 26px; padding: 5px 14px 5px 5px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: 0 8px 22px -14px rgba(22,71,184,.5); color: var(--ink); font-size: 14px; font-weight: 600; transition: border-color .2s ease, transform .2s ease; }
+.announce:hover{ border-color: var(--sky); color: var(--ink); transform: translateY(-1px); }
+.announce .chip{ padding: 4px 10px; border-radius: 999px; background: var(--blue); color: #fff; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+.announce svg{ width: 15px; height: 15px; color: var(--blue); }
+.spotlight{ display: grid; grid-template-columns: .9fr 1.1fr; gap: 44px; align-items: center; padding: clamp(26px, 4vw, 48px); border-radius: 28px; background: radial-gradient(520px 300px at 100% 0%, rgba(90,162,255,.2), transparent 65%), var(--wash); border: 1px solid #D3E1F8; }
+.spotlight h2{ font-size: clamp(30px, 4vw, 42px); margin-bottom: 16px; }
+.spotlight .badge{ margin-bottom: 20px; }
+.spot-lead{ color: var(--muted); font-size: 17px; margin-bottom: 22px; }
+.spotlight .ticks{ margin-bottom: 28px; }
+.spot-shot{ display: block; background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(22,71,184,.5); transition: transform .25s ease, box-shadow .25s ease; }
+.spot-shot:hover{ transform: translateY(-4px); box-shadow: 0 36px 66px -30px rgba(22,71,184,.55); }
+.spot-shot img{ display: block; width: 100%; height: auto; }
+@media (max-width: 900px){ .spotlight{ grid-template-columns: 1fr; gap: 32px; } }
+
 /* ---------- Footer ---------- */
 footer{ margin-top: 96px; border-top: 1px solid var(--line); background: var(--wash); }
 .foot{ display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; padding-top: 32px; padding-bottom: calc(32px + env(safe-area-inset-bottom)); font-size: 14px; color: var(--muted); }
