@@ -360,3 +360,7 @@ footer{ margin-top: 96px; border-top: 1px solid var(--line); background: var(--w
   *, *::before, *::after{ transition: none !important; animation: none !important; }
   .js .reveal{ opacity: 1; transform: none; }
 }
+
+/* ---------- Home: hero illustration ---------- */
+.hero-art{ position: relative; }
+.hero-art img{ display: block; width: 100%; height: auto; filter: drop-shadow(0 30px 40px rgba(22,71,184,.16)); }
