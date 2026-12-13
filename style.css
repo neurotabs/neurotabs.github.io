@@ -367,6 +367,6 @@ footer{ margin-top: 96px; border-top: 1px solid var(--line); background: var(--w
 }
 
 /* ---------- Home: hero illustration ---------- */
-@media (min-width: 901px){ .hero .container{ grid-template-columns: 1.08fr .92fr; gap: 48px; } .hero-art{ justify-self: end; width: 100%; max-width: 470px; margin-right: -12px; } }
+@media (min-width: 901px){ .hero .container{ grid-template-columns: minmax(0, 1fr) clamp(380px, 43vw, 550px); gap: 40px; } .hero-art{ justify-self: end; width: 100%; max-width: 550px; margin-right: -12px; } }
 .hero-art{ position: relative; }
 .hero-art img{ display: block; width: 100%; height: auto; }
