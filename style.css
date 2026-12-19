@@ -186,6 +186,7 @@ a.menu-item:hover{ background: var(--wash); color: var(--ink); }
 
 /* Teaser cards */
 .teasers{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.teasers .teaser:last-child:nth-child(odd){ grid-column: 1 / -1; }
 .teaser{ display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 30px; color: var(--ink); transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
 a.teaser:hover{ border-color: #BFD4FA; transform: translateY(-3px); box-shadow: 0 22px 44px -26px rgba(31,95,224,.45); color: var(--ink); }
 .teaser h3{ font-size: 24px; margin-bottom: 10px; }

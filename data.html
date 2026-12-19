@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KXVLT2ZP');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Curated synthetic data · NeuroTabs</title>
+<meta name="description" content="Curated synthetic health and biomedical datasets from NeuroTabs, for research projects and simulated clinical trials. Model-generated, not real patients.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="image/logo.png">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXVLT2ZP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a class="brand" href="/"><img src="image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
+    <nav class="nav-right" aria-label="Main">
+      <ul class="nav-links">
+        <li class="has-menu" id="productsMenu">
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="productsPanel">Products <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="menu" id="productsPanel">
+            <div class="menu-card">
+              <a class="menu-item" href="/studio"><b>neurotabs-studio <em>Beta</em></b><span>Local-first AI data analyst</span></a>
+              <a class="menu-item" href="/#lumi"><b>Lumi</b><span>Tabular foundation model</span></a>
+              <a class="menu-item" href="https://github.com/neurotabs/synapse" target="_blank" rel="noopener"><b>synapse</b><span>Synthetic data agent</span></a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/research">Research</a></li>
+        <li><a href="/data" class="active" aria-current="page">Data</a></li>
+        <li><a href="/docs">Docs</a></li>
+      </ul>
+      <a class="icon-btn" href="https://github.com/neurotabs" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg><use href="#i-github"/></svg></a>
+      <a class="btn btn-primary btn-sm nav-cta" href="/#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- DRAFT (local only, not published). Assumption: "our research method" = the MLDS selection method (rank several generators, keep the best, combine them). Confirm before publishing. Release datasets only after the MLDS paper is accepted. -->
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">Data</div>
+      <h1>Curated <span class="blue">synthetic data.</span></h1>
+      <p class="lead">Synthetic health and biomedical tables, selected with our research method. Open for any research project and for simulated clinical trials.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v5M12 16.5v.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <p><b>Coming soon.</b> The datasets are still in research progress. The first datasets will be released after our MLDS paper is accepted. <b>All data here is model-generated. It is not real patients and not clinical evidence.</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Datasets</span>
+        <h2>The <span class="blue">catalogue.</span></h2>
+        <p>No datasets are published yet. This is what each entry will list.</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="plain">
+          <thead><tr><th>Field</th><th>What it tells you</th></tr></thead>
+          <tbody>
+            <tr><td>Name and version</td><td>A dated, versioned release so results can be reproduced.</td></tr>
+            <tr><td>Area and outcome</td><td>Disease or data type, and the outcome column.</td></tr>
+            <tr><td>Size</td><td>Number of rows and columns.</td></tr>
+            <tr><td>Source data and license</td><td>Where the real data came from and that its license allows a synthetic release.</td></tr>
+            <tr><td>Generators and method settings</td><td>Which generators were used, which ranked best, and the exact MLDS settings.</td></tr>
+            <tr><td>Quality card</td><td>Fidelity, usefulness, privacy checks and known limits.</td></tr>
+            <tr><td>Download and citation</td><td>File, license for the synthetic data, and how to cite it.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Quality card</span>
+        <h2>Every dataset comes with <span class="blue">its limits.</span></h2>
+      </div>
+      <div class="list">
+        <article class="item reveal"><div><span class="badge">Fidelity</span></div><div><h3>Does it look like the real data?</h3><p>Distribution match for each column and for pairs of columns.</p></div></article>
+        <article class="item reveal"><div><span class="badge">Usefulness</span></div><div><h3>Can you train on it?</h3><p>Models trained on the synthetic data and tested on real data, compared with models trained on real data only.</p></div></article>
+        <article class="item reveal"><div><span class="badge">Privacy</span></div><div><h3>Does it leak?</h3><p>Distance to the closest real record and membership inference tests. Synthetic data is not automatically private, so results are shown, not assumed.</p></div></article>
+        <article class="item reveal"><div><span class="badge">Plausibility</span></div><div><h3>Is it clinically possible?</h3><p>Checks for impossible values and combinations, with the failures listed.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Use it for</span>
+        <h2>Any research project, <span class="blue">and simulated trials.</span></h2>
+      </div>
+      <div class="list">
+        <article class="item reveal">
+          <div><span class="badge">Research</span></div>
+          <div>
+            <h3>Research projects</h3>
+            <p>Develop and compare methods, teach, run pilot analyses, and test your code before you have access to real data.</p>
+          </div>
+        </article>
+        <article class="item reveal">
+          <div><span class="badge">Simulation</span></div>
+          <div>
+            <h3>Simulated clinical trials</h3>
+            <p>Dry-run a protocol, plan sample size and power, and test your analysis code on simulated cohorts with stated assumptions about the treatment effect, dropout and adherence.</p>
+          </div>
+        </article>
+      </div>
+      <div class="note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v5M12 16.5v.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <p><b>What a simulation can and cannot do.</b> It can test a design, your code and your sample size. It cannot show that a treatment works or is safe: any effect in synthetic data comes from the generator and the assumptions, not from the real world. Please do not use it for clinical decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-wrap">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="label">Request a dataset</span>
+        <h2>Need synthetic data for your project?</h2>
+        <p>Tell us your data type and your use case. We are open to research collaborations.</p>
+        <div class="actions">
+          <a class="btn btn-white" href="mailto:inyoman.m@chula.ac.th"><svg><use href="#i-mail"/></svg> Email us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container foot">
+    <div>
+      <a class="brand" href="/"><img src="image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
+      <div style="margin-top:8px">© <span id="year"></span> NeuroTabs · AI for health and biomedical data</div>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a><a href="/research">Research</a><a href="/data">Data</a><a href="/docs">Docs</a><a href="https://github.com/neurotabs" target="_blank" rel="noopener">GitHub</a><a href="https://mahayasa.github.io/" target="_blank" rel="noopener">Founder</a>
+    </nav>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+
+<script src="site.js"></script>
+</body>
+</html>
