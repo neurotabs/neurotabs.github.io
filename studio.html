@@ -78,7 +78,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="lead">A private, local-first AI data analyst. Ask questions about any table in plain language. The code runs on your computer, and your rows never go to the AI. Specialised in health and biomedical data.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#download"><svg><use href="#i-download"/></svg> Download for Windows</a>
-        <a class="btn btn-ghost" href="https://github.com/neurotabs/neurotabs-studio" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> View on GitHub</a>
+        <a class="btn btn-ghost" href="https://github.com/neurotabs/studio" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> View on GitHub</a>
       </div>
       <div class="meta-row"><span>Beta v0.1.0</span><span>Windows</span><span>MIT license</span><span>Research prototype</span></div>
       <div class="shot reveal">
@@ -105,8 +105,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="dl-card reveal">
           <div class="dl-head"><svg class="dl-ico"><use href="#i-github"/></svg><div><h3>Run from source</h3><span>For developers · needs Node.js 20+</span></div></div>
-          <pre class="code"><code>git clone https://github.com/neurotabs/neurotabs-studio.git
-cd neurotabs-studio
+          <pre class="code"><code>git clone https://github.com/neurotabs/studio.git
+cd studio
 npm install
 npm start</code></pre>
           <p class="fine">macOS and Linux installers are not available yet.</p>
@@ -126,7 +126,7 @@ npm start</code></pre>
       <div class="req-grid">
         <div class="req reveal"><span class="req-n">1</span><h3>Windows computer</h3><p>The beta installer is for 64-bit Windows. Other systems are not supported yet.</p><span class="pill must">Required</span></div>
         <div class="req reveal"><span class="req-n">2</span><h3>Python 3.9 or newer</h3><p>Analyses run in Python on your computer. Get it from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a>. On first launch, Studio checks it and offers to install the analysis packages for you.</p><span class="pill must">Required</span></div>
-        <div class="req reveal"><span class="req-n">3</span><h3>An AI model</h3><p>Use a local model such as <a href="https://ollama.com/" target="_blank" rel="noopener">Ollama</a>, or add a cloud API key in <b>Settings → AI models</b>.</p><p class="tip"><span class="pill rec">Starter</span> <b>gemini-3.1-flash-lite</b> or <b>gemini-3.5-flash-lite</b> for daily tasks, and <b>gemini-3.6-flash</b> for heavier tasks. Get a key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> and read the <a href="https://github.com/neurotabs/neurotabs-studio#install" target="_blank" rel="noopener">installation guide</a>.</p><span class="pill must">Required</span></div>
+        <div class="req reveal"><span class="req-n">3</span><h3>An AI model</h3><p>Use a local model such as <a href="https://ollama.com/" target="_blank" rel="noopener">Ollama</a>, or add a cloud API key in <b>Settings → AI models</b>.</p><p class="tip"><span class="pill rec">Starter</span> <b>gemini-3.1-flash-lite</b> or <b>gemini-3.5-flash-lite</b> for daily tasks, and <b>gemini-3.6-flash</b> for heavier tasks. Get a key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> and read the <a href="https://github.com/neurotabs/studio#install" target="_blank" rel="noopener">installation guide</a>.</p><span class="pill must">Required</span></div>
         <div class="req reveal"><span class="req-n">4</span><h3>A table to analyse</h3><p>CSV, TSV, Excel or Parquet. Make sure you have the right to use the data: ethics approval, data-use agreement or consent.</p><span class="pill must">Required</span></div>
       </div>
       <div class="note reveal">
@@ -198,7 +198,7 @@ npm start</code></pre>
       <ol class="q-list reveal">
         <li><b>Download and run the installer</b><span>Get the .exe from GitHub Releases. If SmartScreen appears, choose More info, then Run anyway.</span></li>
         <li><b>Let Studio check your computer</b><span>On launch it checks Python, the analysis packages, the AI model and your computer. Click Proceed to install if packages are missing.</span></li>
-        <li><b>Connect an AI model</b><span>Use a local model, or add a cloud API key in Settings → AI models. To start for free, we recommend gemini-3.1-flash-lite or gemini-3.5-flash-lite for daily tasks, and gemini-3.6-flash for heavier tasks, with a free Google AI Studio key. <a href="https://github.com/neurotabs/neurotabs-studio#install" target="_blank" rel="noopener">Read the install guide</a> for details.</span></li>
+        <li><b>Connect an AI model</b><span>Use a local model, or add a cloud API key in Settings → AI models. To start for free, we recommend gemini-3.1-flash-lite or gemini-3.5-flash-lite for daily tasks, and gemini-3.6-flash for heavier tasks, with a free Google AI Studio key. <a href="https://github.com/neurotabs/studio#install" target="_blank" rel="noopener">Read the install guide</a> for details.</span></li>
         <li><b>Open a table and ask</b><span>Open a CSV, Excel or Parquet file, or try the demo cohort, then ask your question in plain language.</span></li>
       </ol>
     </div>
@@ -224,7 +224,7 @@ npm start</code></pre>
           <details><summary>Windows says "Windows protected your PC". Is that safe?</summary><p>The installer is not code-signed yet, so SmartScreen warns about unknown publishers. Choose <b>More info → Run anyway</b>. You can read all the code on GitHub, and a signed installer is on the roadmap.</p></details>
           <details><summary>Which AI models can I use?</summary><p>Any OpenAI-compatible endpoint. That includes local options (Ollama, LM Studio, llama-server, Jan) and cloud services (OpenAI, Anthropic, Gemini, Groq, OpenRouter and others). The Claude Code CLI also works. Studio detects what is installed.</p></details>
           <details><summary>Which model should I start with?</summary><p>We recommend these free starters: <b>gemini-3.1-flash-lite</b> or <b>gemini-3.5-flash-lite</b> for daily tasks such as quick questions and simple charts, and <b>gemini-3.6-flash</b> for heavier tasks such as multi-step analyses. Create an API key in <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>, then add it in <b>Settings → AI models</b>. Free usage has limits set by Google, and free-tier terms can allow your prompts to be used to improve Google products. Studio sends the AI only column names, summary statistics and filtered results, never raw rows. If your data is sensitive, use a local model or Strict mode instead.</p></details>
-          <details><summary>How do I install or connect a model?</summary><p>There are two ways. <b>Local:</b> install a runtime such as <a href="https://ollama.com/" target="_blank" rel="noopener">Ollama</a>, download a model, and Studio detects it. <b>Cloud:</b> open <b>Settings → AI models</b> and paste an API key, for example a free Google AI Studio key for gemini-3.5-flash-lite or gemini-3.6-flash. Step-by-step instructions are in our <a href="https://github.com/neurotabs/neurotabs-studio#install" target="_blank" rel="noopener">documentation on GitHub</a>.</p></details>
+          <details><summary>How do I install or connect a model?</summary><p>There are two ways. <b>Local:</b> install a runtime such as <a href="https://ollama.com/" target="_blank" rel="noopener">Ollama</a>, download a model, and Studio detects it. <b>Cloud:</b> open <b>Settings → AI models</b> and paste an API key, for example a free Google AI Studio key for gemini-3.5-flash-lite or gemini-3.6-flash. Step-by-step instructions are in our <a href="https://github.com/neurotabs/studio#install" target="_blank" rel="noopener">documentation on GitHub</a>.</p></details>
           <details><summary>Do I need an account?</summary><p>No. There is no sign-in. A local model needs nothing else, and a cloud model needs your own API key.</p></details>
         </div>
 
@@ -255,7 +255,7 @@ npm start</code></pre>
         <p>Found a bug or have an idea? Tell us on GitHub or by email. Beta feedback shapes what we build next.</p>
         <div class="actions">
           <a class="btn btn-white" href="#download"><svg><use href="#i-download"/></svg> Download for Windows</a>
-          <a class="btn btn-line" href="https://github.com/neurotabs/neurotabs-studio/issues" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Report an issue</a>
+          <a class="btn btn-line" href="https://github.com/neurotabs/studio/issues" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Report an issue</a>
         </div>
       </div>
     </div>
