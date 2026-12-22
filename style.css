@@ -222,6 +222,7 @@ a.teaser:hover{ border-color: #BFD4FA; transform: translateY(-3px); box-shadow: 
 .pub-hero .badge{ margin-bottom: 18px; }
 .pub-hero .tag-status{ margin: 0 0 18px 8px; }
 .pub-hero h1{ max-width: 18em; }
+.pub-hero .meta-row span::before{ width: 6px; height: 6px; border-radius: 50%; -webkit-mask: none; mask: none; }
 .pub-hero + .section{ padding-top: 28px; }
 .pub-hero + .section .note{ margin-top: 0; }
 
