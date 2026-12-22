@@ -53,7 +53,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="menu" id="productsPanel">
             <div class="menu-card">
               <a class="menu-item" href="/studio"><b>neurotabs-studio <em>Beta</em></b><span>Local-first AI data analyst</span></a>
-              <a class="menu-item" href="/#lumi"><b>Lumi</b><span>Tabular foundation model</span></a>
+              <a class="menu-item" href="/#lumi"><b>Lumi</b><span>Tabular generative foundation model</span></a>
               <a class="menu-item" href="https://github.com/neurotabs/synapse" target="_blank" rel="noopener"><b>synapse</b><span>Synthetic data agent</span></a>
             </div>
           </div>
@@ -216,6 +216,7 @@ npm start</code></pre>
           <button class="tab active" role="tab" id="tab-start" aria-selected="true" aria-controls="panel-start" data-tab="start">Getting started</button>
           <button class="tab" role="tab" id="tab-privacy" aria-selected="false" aria-controls="panel-privacy" data-tab="privacy" tabindex="-1">Privacy</button>
           <button class="tab" role="tab" id="tab-using" aria-selected="false" aria-controls="panel-using" data-tab="using" tabindex="-1">Using Studio</button>
+          <button class="tab" role="tab" id="tab-roadmap" aria-selected="false" aria-controls="panel-roadmap" data-tab="roadmap" tabindex="-1">Roadmap</button>
         </div>
 
         <div class="tab-panel active" role="tabpanel" id="panel-start" aria-labelledby="tab-start">
@@ -240,8 +241,25 @@ npm start</code></pre>
           <details open><summary>What kinds of files can I open?</summary><p>CSV, TSV, Excel and Parquet files. They are read in place.</p></details>
           <details><summary>Can I see and reuse the code?</summary><p>Yes. Every answer comes with the code that produced it. Edit and re-run cells in the notebook drawer, and export to <code>.ipynb</code> (code only).</p></details>
           <details><summary>What are connectors?</summary><p>Specialist models the analyst can call, all running locally: TabPFN for prediction, MedGemma for turning clinical notes into columns, scGPT for single-cell embeddings, and Synapse for synthetic tables. Each one is off until you accept its terms, and each keeps its own license, so check them before commercial use.</p></details>
-          <details><summary>Does Studio include Lumi?</summary><p>Not yet. Lumi, our tabular foundation model, is still in research. Cohort augmentation and patient simulation show as "coming soon" in the app. For synthetic tables today, use the Synapse connector.</p></details>
+          <details><summary>Does Studio include Lumi?</summary><p>Not yet. Lumi, our tabular generative foundation model, is still in research. Cohort augmentation and patient simulation show as "coming soon" in the app. For synthetic tables today, use the Synapse connector.</p></details>
           <details><summary>What does "beta" mean here?</summary><p>Studio is version 0.1.0, a research prototype. Features and screens will change, and results are for research only, not clinical decisions. Feedback is welcome on GitHub.</p></details>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-roadmap" aria-labelledby="tab-roadmap" hidden>
+          <p class="rm-note">What we plan to build next. The order and timing may change.</p>
+          <ul class="rm">
+            <li><b>Lumi</b><span>Our tabular generative foundation model, in research: cohort augmentation and patient simulation, with a Validator scorecard.</span></li>
+            <li><b>Artifacts</b><span>A place to store and share your generated synthetic data.</span></li>
+            <li><b>macOS and Linux installers</b><span>Studio is Windows only today.</span></li>
+            <li><b>Database connectors</b><span>Analyse tables straight from local databases such as MySQL and PostgreSQL.</span></li>
+            <li><b>More connectors</b><span>For biomedical data: language, imaging and signals, omics and molecular sequences.</span></li>
+            <li><b>Teams</b><span>Sign-in, shared analyses and a team privacy policy.</span></li>
+            <li><b>Dashboards</b><span>Panels built from your data, shareable as HTML, PDF or PNG.</span></li>
+            <li><b>Agent Builder</b><span>Analyst, Scientist and Researcher agents based on team and lab needs.</span></li>
+            <li><b>NeuroTabs hosted fine-tuned LLM</b><span>A fine-tuned language model hosted by NeuroTabs.</span></li>
+            <li><b>Self-hosted MCP server</b><span>Run NeuroTabs products on your own servers and connect AI assistants to them through MCP, for example to generate synthetic data for your project.</span></li>
+            <li><b>Curated synthetic data</b><span>A collection of synthetic data made by the NeuroTabs synthetic data generation method.</span></li>
+            <li><b>Watermarked synthetic data</b><span>Marks synthetic data so it can be recognised later. This helps keep it from being mistaken for real patient data, and lets you check where it came from.</span></li>
+          </ul>
         </div>
       </div>
     </div>
