@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KXVLT2ZP');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MLDS for Imbalanced RNA-Seq Classification · NeuroTabs Research</title>
+<meta name="description" content="MLDS, a machine learning-driven framework for ensemble synthetic data selection, applied to imbalanced RNA-seq gene expression classification. Currently under submission.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="/image/logo.png">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXVLT2ZP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.5 2"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a class="brand" href="/"><img src="/image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
+    <nav class="nav-right" aria-label="Main">
+      <ul class="nav-links">
+        <li class="has-menu" id="productsMenu">
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="productsPanel">Products <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="menu" id="productsPanel">
+            <div class="menu-card">
+              <a class="menu-item" href="/studio"><b>neurotabs-studio <em>Beta</em></b><span>Local-first AI data analyst</span></a>
+              <a class="menu-item" href="/#lumi"><b>Lumi</b><span>Tabular foundation model</span></a>
+              <a class="menu-item" href="https://github.com/neurotabs/synapse" target="_blank" rel="noopener"><b>synapse</b><span>Synthetic data agent</span></a>
+            </div>
+          </div>
+        </li>
+        <li><a href="/research" class="active" aria-current="page">Research</a></li>
+        <li><a href="/data">Data</a></li>
+        <li><a href="/docs">Docs</a></li>
+      </ul>
+      <a class="icon-btn" href="https://github.com/neurotabs" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg><use href="#i-github"/></svg></a>
+      <a class="btn btn-primary btn-sm nav-cta" href="/#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero pub-hero">
+    <div class="container">
+      <div class="eyebrow"><a href="/research" style="color:inherit">Research</a> / Publication</div>
+      <span class="badge plain">Under submission</span>
+      <h1>MLDS for Imbalanced RNA-Seq <span class="blue">Classification.</span></h1>
+      <p class="lead">A machine learning-driven framework that selects and combines synthetic data generators to correct severe class imbalance in RNA-seq gene expression classification.</p>
+      <div class="meta-row">
+        <span>Chulalongkorn University, KMUTNB Thailand &amp; Heidelberg University, Germany</span>
+        <span>Status: under submission</span>
+      </div>
+      <div class="actions" style="margin-top:28px">
+        <a class="btn btn-ghost btn-sm" href="https://github.com/neurotabs/MLDS" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Code</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="note reveal">
+        <svg><use href="#i-clock"/></svg>
+        <p><b>This paper is currently under submission.</b> The method and code are public, but the manuscript has not yet been peer-reviewed. This page will be updated with the preprint, venue, and final results once available.</p>
+      </div>
+
+      <div class="prose reveal" style="margin-top:44px">
+        <h2>Abstract</h2>
+        <p>Class imbalance is common in RNA-seq gene expression datasets, where clinically important classes, such as a rare cancer subtype or disease state, are often underrepresented. This hurts classifier performance on exactly the classes that matter most. Synthetic data generation is a natural way to rebalance these datasets, but no single generator performs best across all datasets, class ratios, or downstream classifiers, so a wrong choice can hurt more than it helps.</p>
+        <p>We propose <strong>MLDS</strong> (Machine Learning-Driven Selection), a framework that evaluates a pool of synthetic data generators on a given dataset and learns to select and combine the ones that most improve downstream classification. Rather than committing to one generator ahead of time, MLDS builds an ensemble of synthetic data tailored to the dataset at hand, and is evaluated on imbalanced RNA-seq classification tasks.</p>
+
+        <h2>Motivation</h2>
+        <p>Common approaches to class imbalance, such as oversampling with a fixed method like SMOTE or a single generative model, make a static choice that does not account for how gene expression datasets differ in size, dimensionality, and class separability. A generator that works well on one cohort can underperform on another. MLDS is designed to remove this guesswork by turning generator selection into a learned, data-driven step.</p>
+
+        <h2>Method overview</h2>
+        <ul>
+          <li><strong>Generator pool.</strong> A set of candidate synthetic data generators spanning interpolation-based, statistical, and generative model families.</li>
+          <li><strong>Learned selection.</strong> A machine learning-driven selector scores each generator's synthetic output on fidelity and downstream utility for the minority class.</li>
+          <li><strong>Ensemble synthesis.</strong> The top-scoring generators are combined into a balanced synthetic cohort, rather than relying on a single method.</li>
+          <li><strong>Evaluation.</strong> The resulting synthetic data is benchmarked on RNA-seq gene expression classification tasks against single-generator baselines.</li>
+        </ul>
+
+        <h2>Status and next steps</h2>
+        <p>The manuscript is complete and currently in the submission process. The reference implementation is open source, and we welcome feedback or collaboration while the paper is under review. This work is also the foundation for Lumi, our biomedical tabular foundation model.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-wrap">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="label">Collaborate</span>
+        <h2>Working on health or genomics data?</h2>
+        <p>Want to try synthetic data? We are open to research collaborations.</p>
+        <div class="actions">
+          <a class="btn btn-white" href="mailto:inyoman.m@chula.ac.th"><svg><use href="#i-mail"/></svg> Email us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container foot">
+    <div>
+      <a class="brand" href="/"><img src="/image/logo.png" alt="" width="32" height="32"><span>Neuro<b>Tabs</b></span></a>
+      <div style="margin-top:8px">© <span id="year"></span> NeuroTabs · AI for health and biomedical data</div>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a><a href="/docs">Docs</a><a href="https://github.com/neurotabs" target="_blank" rel="noopener">GitHub</a><a href="https://mahayasa.github.io/" target="_blank" rel="noopener">Founder</a>
+    </nav>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+
+<script src="/site.js"></script>
+</body>
+</html>
