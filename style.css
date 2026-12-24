@@ -269,7 +269,7 @@ a.item:hover{ border-color: #BFD4FA; transform: translateY(-2px); box-shadow: 0 
 .shot-bar span{ margin-left: 6px; }
 .shot-bar.slim{ padding: 8px 14px; gap: 6px; }
 .shot-bar.slim i{ width: 8px; height: 8px; }
-.shots{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 28px; }
+.shots{ display: grid; grid-template-columns: 1.264fr 1fr; align-items: start; gap: 18px; margin-top: 28px; }
 @media (max-width: 760px){ .shots{ grid-template-columns: 1fr; } }
 
 code{ font-family: var(--mono); font-size: .88em; background: var(--wash); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; }
