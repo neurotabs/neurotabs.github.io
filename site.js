@@ -66,7 +66,7 @@
       closing = true; dlg.classList.add('closing');
       setTimeout(function(){ dlg.classList.remove('closing'); closing = false; dlg.close(); }, 200);
     }
-    dlg.addEventListener('click', function(e){ if(e.target === dlg || e.target.hasAttribute('data-close')) shut(); });
+    dlg.addEventListener('click', function(e){ if(e.target === dlg || (e.target.closest && e.target.closest('[data-close]'))) shut(); });
     dlg.addEventListener('cancel', function(e){ e.preventDefault(); shut(); });
     dlg.addEventListener('close', function(){ btn.focus(); });
   });
