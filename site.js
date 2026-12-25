@@ -52,6 +52,49 @@
     });
   });
 
+  /* Screenshot carousel */
+  document.querySelectorAll('[data-carousel]').forEach(function(root){
+    var track = root.querySelector('.car-track');
+    var slides = [].slice.call(root.querySelectorAll('.car-slide'));
+    var dotsBox = root.querySelector('.car-dots');
+    var cap = root.querySelector('.car-cap');
+    var title = root.querySelector('.car-title');
+    var cur = 0, dots = [];
+    function go(i){
+      i = (i + slides.length) % slides.length;
+      track.scrollTo({ left: slides[i].offsetLeft, behavior: reduce ? 'auto' : 'smooth' });
+    }
+    function mark(i){
+      cur = i;
+      dots.forEach(function(d, n){ d.setAttribute('aria-selected', n === i ? 'true' : 'false'); });
+      cap.textContent = slides[i].getAttribute('data-cap');
+      title.textContent = slides[i].getAttribute('data-title');
+    }
+    slides.forEach(function(sl, n){
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'car-dot'; b.setAttribute('role', 'tab');
+      b.setAttribute('aria-label', sl.getAttribute('data-title'));
+      b.addEventListener('click', function(){ go(n); });
+      dotsBox.appendChild(b); dots.push(b);
+    });
+    mark(0);
+    var raf;
+    track.addEventListener('scroll', function(){
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function(){
+        var i = Math.round(track.scrollLeft / track.clientWidth);
+        if(i !== cur) mark(Math.max(0, Math.min(slides.length - 1, i)));
+      });
+    }, { passive: true });
+    root.querySelector('.prev').addEventListener('click', function(){ go(cur - 1); });
+    root.querySelector('.next').addEventListener('click', function(){ go(cur + 1); });
+    track.addEventListener('keydown', function(e){
+      if(e.key === 'ArrowRight'){ e.preventDefault(); go(cur + 1); }
+      if(e.key === 'ArrowLeft'){ e.preventDefault(); go(cur - 1); }
+    });
+    window.addEventListener('resize', function(){ track.scrollTo({ left: slides[cur].offsetLeft, behavior: 'auto' }); });
+  });
+
   /* Gentle reveal on scroll */
   var items = document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window) || reduce){
