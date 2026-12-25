@@ -52,6 +52,25 @@
     });
   });
 
+  /* Dialog openers */
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    var dlg = document.getElementById(btn.getAttribute('data-open'));
+    if(!dlg || typeof dlg.showModal !== 'function') return;
+    function open(){ dlg.showModal(); var bx = dlg.querySelector('.ag-box'); if(bx) bx.scrollTop = 0; }
+    btn.addEventListener('click', open);
+    btn.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); } });
+    var closing = false;
+    function shut(){
+      if(!dlg.open || closing) return;
+      if(reduce){ dlg.close(); return; }
+      closing = true; dlg.classList.add('closing');
+      setTimeout(function(){ dlg.classList.remove('closing'); closing = false; dlg.close(); }, 200);
+    }
+    dlg.addEventListener('click', function(e){ if(e.target === dlg || e.target.hasAttribute('data-close')) shut(); });
+    dlg.addEventListener('cancel', function(e){ e.preventDefault(); shut(); });
+    dlg.addEventListener('close', function(){ btn.focus(); });
+  });
+
   /* Screenshot carousel */
   document.querySelectorAll('[data-carousel]').forEach(function(root){
     var track = root.querySelector('.car-track');

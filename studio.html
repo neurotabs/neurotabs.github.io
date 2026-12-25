@@ -37,6 +37,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></g></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></g></symbol>
     <symbol id="i-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></g></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V4.5M9.5 4.5h5"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/><path d="M9.5 16.5h5"/></g></symbol>
     <symbol id="i-plug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></g></symbol>
     <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M8 15l3-4 3 2 5-6"/></g></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/></g></symbol>
@@ -165,7 +166,7 @@ npm start</code></pre>
         <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-cpu"/></svg></div><h3>Any AI model</h3><p>Local (Ollama, LM Studio, llama-server, Jan) or cloud (OpenAI, Anthropic, Gemini, Groq, OpenRouter and more). Studio detects what is installed.</p></div>
         <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-plug"/></svg></div><h3>Connectors</h3><p>Specialist models the analyst can call, all running locally: TabPFN, MedGemma, scGPT and Synapse for synthetic tables with a quality and privacy scorecard.</p></div>
         <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-chart"/></svg></div><h3>Dashboards</h3><p>Turn your charts and key numbers into a dashboard of panels. Style it, ask the AI to add panels, and export it as HTML, PDF or PNG. Charts can also be zoomed, copied or saved as PNG.</p></div>
-        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-book"/></svg></div><h3>History and appearance</h3><p>Analyses are saved on your computer, with search, rename and pin. Light and dark appearance.</p></div>
+        <div class="feat feat-btn reveal" role="button" tabindex="0" data-open="agents-dialog" aria-haspopup="dialog"><div class="cell-ico"><svg><use href="#i-bot"/></svg></div><h3>Agents</h3><p>Pick an agent to work on your files in a project: Dasha for analysis, Tabs for cleaning, Dr. Mochi for prediction and more, or build your own. You see every step, and nothing is saved until you approve it.</p><span class="feat-more">Meet our agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </div>
 
     </div>
@@ -264,7 +265,6 @@ npm start</code></pre>
             <li><b>Database connectors</b><span>Analyse tables straight from local databases such as MySQL and PostgreSQL.</span></li>
             <li><b>More connectors</b><span>For biomedical data: language, imaging and signals, omics and molecular sequences.</span></li>
             <li><b>Teams</b><span>Sign-in, shared analyses and a team privacy policy.</span></li>
-            <li><b>Agent Builder</b><span>Analyst, Scientist and Researcher agents based on team and lab needs.</span></li>
             <li><b>NeuroTabs hosted fine-tuned LLM</b><span>A fine-tuned language model hosted by NeuroTabs.</span></li>
             <li><b>Self-hosted MCP server</b><span>Run NeuroTabs products on your own servers and connect AI assistants to them through MCP, for example to generate synthetic data for your project.</span></li>
             <li><b>Curated synthetic data</b><span>A collection of synthetic data made by the NeuroTabs synthetic data generation method.</span></li>
@@ -305,6 +305,39 @@ npm start</code></pre>
 
 <button class="to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
 
+  <dialog class="ag-dialog" id="agents-dialog" aria-labelledby="agents-title">
+    <div class="ag-box">
+      <button type="button" class="ag-close" aria-label="Close" data-close><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <h2 id="agents-title">Meet our <span class="blue">agents</span></h2>
+      <p class="ag-lead">Agents work on your files in a project. You see every step, and nothing changes until you approve it.</p>
+      <div class="ag-grid">
+          <article class="ag" style="--c:#2F6FE0">
+            <div class="ag-head"><img src="image/studio/agents/dasha.png" alt="" width="52" height="52" loading="lazy"><div><h3>Dasha</h3><span>Data Analyst</span></div></div>
+            <p>Answers questions about your tables, adds formulas and makes summaries.</p>
+          </article>
+          <article class="ag" style="--c:#E8A33D">
+            <div class="ag-head"><img src="image/studio/agents/tabs.png" alt="" width="52" height="52" loading="lazy"><div><h3>Tabs</h3><span>Data Helper</span></div></div>
+            <p>Cleans, merges and reformats your tables, one step at a time.</p>
+          </article>
+          <article class="ag" style="--c:#8B5CF6">
+            <div class="ag-head"><img src="image/studio/agents/mochi.png" alt="" width="52" height="52" loading="lazy"><div><h3>Dr. Mochi</h3><span>Data Scientist</span></div></div>
+            <p>Builds prediction models and compares them with honest numbers.</p>
+          </article>
+          <article class="ag" style="--c:#1FA58F">
+            <div class="ag-head"><img src="image/studio/agents/gene.png" alt="" width="52" height="52" loading="lazy"><div><h3>Gene</h3><span>Bioinformatics Assistant</span></div></div>
+            <p>Checks quality and makes summaries of gene and sample tables.</p>
+          </article>
+          <article class="ag" style="--c:#E5557F">
+            <div class="ag-head"><img src="image/studio/agents/pip.png" alt="" width="52" height="52" loading="lazy"><div><h3>Prof. Pip</h3><span>Research Assistant</span></div></div>
+            <p>Helps write your study plan and methods text.</p>
+          </article>
+          <article class="ag" style="--c:#7B879C">
+            <div class="ag-head"><img src="image/studio/agents/agent.png" alt="" width="52" height="52" loading="lazy"><div><h3>Agent</h3><span>Custom agent</span></div></div>
+            <p>Your own agent: describe the job and set the rules.</p>
+          </article>
+      </div>
+    </div>
+  </dialog>
 <script src="site.js"></script>
 </body>
 </html>
