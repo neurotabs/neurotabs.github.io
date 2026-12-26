@@ -27,6 +27,21 @@
     pm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
   }
 
+  /* Mobile header menu */
+  var nt = document.querySelector('.nav-toggle');
+  if(nt && nav){
+    function setNav(open){
+      nav.classList.toggle('open', open);
+      nt.setAttribute('aria-expanded', open ? 'true' : 'false');
+      nt.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    nt.addEventListener('click', function(e){ e.stopPropagation(); setNav(!nav.classList.contains('open')); });
+    document.addEventListener('click', function(e){ if(nav.classList.contains('open') && !nav.contains(e.target)) setNav(false); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && nav.classList.contains('open')){ setNav(false); nt.focus(); } });
+    nav.querySelectorAll('.nav-right a').forEach(function(a){ a.addEventListener('click', function(){ setNav(false); }); });
+    window.addEventListener('resize', function(){ if(window.innerWidth > 760) setNav(false); });
+  }
+
   /* FAQ tabs */
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   function showTab(t, focus){
