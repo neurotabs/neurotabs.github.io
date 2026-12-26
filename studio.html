@@ -164,12 +164,12 @@ npm start</code></pre>
         <p>The AI plans the analysis and writes Python. Your computer runs it, and every answer comes with the code that produced it.</p>
       </div>
       <div class="feat-grid">
-        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-chat"/></svg></div><h3>Chat-first analysis</h3><p>Answers stream in. Each step appears as a card with its tables and charts, and the full code is one click away. Edit and re-run any cell in the notebook drawer, and export to <code>.ipynb</code>.</p></div>
-        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-heart"/></svg></div><h3>Made for health data</h3><p>Ready-made tools for health research. Summarise your patients in a standard baseline table, spot missing data, flag values that look wrong, and build prediction models with clear accuracy scores. Very small counts are hidden to protect privacy.</p></div>
-        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-cpu"/></svg></div><h3>Any AI model</h3><p>Local (Ollama, LM Studio, llama-server, Jan) or cloud (OpenAI, Anthropic, Gemini, Groq, OpenRouter and more). Studio detects what is installed.</p></div>
-        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-plug"/></svg></div><h3>Connectors</h3><p>Specialist models the analyst can call, all running locally: TabPFN, MedGemma, scGPT and Synapse for synthetic tables with a quality and privacy scorecard.</p></div>
-        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-chart"/></svg></div><h3>Dashboards</h3><p>Turn your charts and key numbers into a dashboard of panels. Style it, ask the AI to add panels, and export it as HTML, PDF or PNG. Charts can also be zoomed, copied or saved as PNG.</p></div>
-        <div class="feat feat-btn reveal" role="button" tabindex="0" data-open="agents-dialog" aria-haspopup="dialog"><div class="cell-ico"><svg><use href="#i-bot"/></svg></div><h3>Agents</h3><p>Pick an agent to work on your files in a project: Dasha for analysis, Tabs for cleaning, Dr. Mochi for prediction and more, or build your own. You see every step, and nothing is saved until you approve it.</p><span class="feat-more">Meet our agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-chat"/></svg></div><h3>Chat-first analysis</h3><p>Ask questions about your table in plain words. You get answers, tables and charts, and you can always see how each answer was made.</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-cpu"/></svg></div><h3>Any AI model</h3><p>Use the AI you prefer: one that runs on your own computer, or an online one. Studio finds what you already have.</p></div>
+        <div class="feat feat-btn reveal" role="button" tabindex="0" data-open="agents-dialog" aria-haspopup="dialog"><div class="cell-ico"><svg><use href="#i-bot"/></svg></div><h3>Agents</h3><p>Choose a helper for the job, like analysing, cleaning or predicting. You see every step, and nothing changes until you approve it.</p><span class="feat-more">Meet our agents <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-heart"/></svg></div><h3>Any data, special for health</h3><p>Works with any kind of table, and is especially strong with health and biomedical data. It can summarise your patients, find missing or odd values and build prediction models. Very small groups are hidden to protect privacy.</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-plug"/></svg></div><h3>Connectors</h3><p>Optional add-ons for special jobs, like creating artificial data to practise on. They run on your own computer.</p></div>
+        <div class="feat reveal"><div class="cell-ico"><svg><use href="#i-chart"/></svg></div><h3>Dashboards</h3><p>Turn your charts and key numbers into one dashboard. Change the look, ask the AI to add more, and share it as a web page, PDF or image.</p></div>
       </div>
 
     </div>
@@ -189,7 +189,7 @@ npm start</code></pre>
           <tbody>
             <tr><td>Column names, types, missing values</td><td>Yes</td><td>Yes</td></tr>
             <tr><td>Summary statistics (counts under 5 shown as "&lt;5")</td><td>Yes</td><td>Yes</td></tr>
-            <tr><td>Tables from built-in helpers, such as Table 1</td><td>Yes</td><td>Aggregates only</td></tr>
+            <tr><td>Tables from built-in helpers, such as a summary of your patients</td><td>Yes</td><td>Aggregates only</td></tr>
             <tr><td>Other tables and printed output</td><td>First rows, on this computer</td><td>Shape only</td></tr>
             <tr><td>Raw rows, identifier values, figures, files</td><td>No</td><td>No</td></tr>
           </tbody>
