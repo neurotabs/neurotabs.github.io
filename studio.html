@@ -54,7 +54,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="menu" id="productsPanel">
             <div class="menu-card">
               <a class="menu-item" href="/studio"><b>neurotabs-studio <em>Beta</em></b><span>AI private data workspace</span></a>
-              <a class="menu-item" href="/#lumi"><b>Lumi</b><span>Tabular generative foundation model</span></a>
+              <a class="menu-item" href="/#lumi"><b>Tabular foundation model</b><span>Generative, in research</span></a>
               <a class="menu-item" href="https://github.com/neurotabs/synapse" target="_blank" rel="noopener"><b>synapse</b><span>Synthetic data agent</span></a>
             </div>
           </div>
@@ -100,7 +100,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <figure class="car-slide" data-title="Agents" data-cap="Pick an agent for the job. Each one works on your files in a project, step by step."><img src="image/studio/shots/agents.png" alt="NeuroTabs Studio agent picker listing Dash, Tabs, Lamda, Gene, Sigmoid and a custom agent" width="1600" height="1000" loading="lazy"></figure>
               <figure class="car-slide" data-title="Agent workspace" data-cap="Start an agent project, attach a table and give the agent a job. It asks before every change, and nothing is saved until you approve it."><img src="image/studio/shots/agent-preview.png" alt="NeuroTabs Studio agent project with the Scout helper agent, a diabetes cohort table attached and the Ask before every change setting" width="1600" height="1000" loading="lazy"></figure>
               <figure class="car-slide" data-title="Custom agent" data-cap="Build your own agent. Name it, pick a character, describe the job in your own words and add rules."><img src="image/studio/shots/custom-agent.png" alt="NeuroTabs Studio Set up Agent screen with a name field, character choices, colours and voice options" width="1600" height="1000" loading="lazy"></figure>
-              <figure class="car-slide" data-title="NeuroTabs Lab, coming soon" data-cap="Tools built on Lumi, our tabular generative foundation model: cohort augmentation and patient simulation."><img src="image/studio/shots/lab.png" alt="NeuroTabs Lab screen with Cohort Augmentation and Patient Simulation, marked coming soon" width="1600" height="1000" loading="lazy"></figure>
+              <figure class="car-slide" data-title="NeuroTabs Lab, coming soon" data-cap="Tools built on our tabular foundation model: cohort augmentation and patient simulation."><img src="image/studio/shots/lab.png" alt="NeuroTabs Lab screen with Cohort Augmentation and Patient Simulation, marked coming soon" width="1600" height="1000" loading="lazy"></figure>
             </div>
             <button type="button" class="car-btn prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
             <button type="button" class="car-btn next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -273,13 +273,13 @@ npm start</code></pre>
           <details><summary>Can I see and reuse the code?</summary><p>Yes. Every answer comes with the code that produced it. Edit and re-run cells in the notebook drawer, and export to <code>.ipynb</code> (code only).</p></details>
           <details><summary>What are connectors?</summary><p>Specialist models the analyst can call, all running locally: TabPFN for prediction, MedGemma for turning clinical notes into columns, scGPT for single-cell embeddings, Synapse for synthetic tables, and MLDS for choosing the best synthetic data. Each one is off until you accept its terms, and each keeps its own license, so check them before commercial use.</p></details>
           <details><summary>What is the MLDS connector?</summary><p>MLDS helps when you have synthetic versions of a table and want to know which one to trust. It ranks them by how well a model trained on each one does on your real test rows, then builds a balanced training set from the best ones, which is useful when one group is rare. It runs on your own computer and is open source (Apache 2.0). Read about the method in <a href="/publications/mlds-imbalanced-rna-seq-classification">the paper</a> or see the <a href="https://github.com/neurotabs/MLDS" target="_blank" rel="noopener">code on GitHub</a>.</p></details>
-          <details><summary>Does Studio include Lumi?</summary><p>Not yet. Lumi, our tabular generative foundation model, is still in research. Cohort augmentation and patient simulation show as "coming soon" in the app. For synthetic tables today, use the Synapse connector.</p></details>
+          <details><summary>Does Studio include the tabular foundation model?</summary><p>Not yet. Our tabular foundation model is still in research. Cohort augmentation and patient simulation show as "coming soon" in the app. For synthetic tables today, use the Synapse connector.</p></details>
           <details><summary>What does "beta" mean here?</summary><p>Studio is version 0.1.0, a research prototype. Features and screens will change, and results are for research only, not clinical decisions. Feedback is welcome on GitHub.</p></details>
         </div>
         <div class="tab-panel" role="tabpanel" id="panel-roadmap" aria-labelledby="tab-roadmap" hidden>
           <p class="rm-note">What we plan to build next. The order and timing may change.</p>
           <ul class="rm">
-            <li><b>Lumi</b><span>Our tabular generative foundation model, in research: cohort augmentation and patient simulation, with a Validator scorecard.</span></li>
+            <li><b>Tabular foundation model</b><span>In research: cohort augmentation and patient simulation, with a Validator scorecard.</span></li>
             <li><b>Artifacts</b><span>A place to store and share your generated synthetic data.</span></li>
             <li><b>Database connectors</b><span>Analyse tables straight from local databases such as MySQL and PostgreSQL.</span></li>
             <li><b>More connectors</b><span>For biomedical data: language, imaging and signals, omics and molecular sequences.</span></li>
